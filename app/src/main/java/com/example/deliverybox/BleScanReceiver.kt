@@ -20,7 +20,7 @@ class BleScanReceiver : BroadcastReceiver() {
         val SERVICE_UUID: UUID = UUID.fromString(SERVICE_UUID_STR)
         val CHALLENGE_CHAR_UUID: UUID = UUID.fromString("beb5483e-36e1-4688-b7f5-ea07361b26a8")
         val RESPONSE_CHAR_UUID: UUID = UUID.fromString("1c95d5e3-d8f7-413a-bf3d-7a2e5d7be87e")
-        const val SECRET_KEY = "MySuperSecretDeliveryBoxKey2026!"
+        const val SECRET_KEY = "ここを自分だけの秘密の合言葉に変更する"
 
         private var lastConnectTime = 0L
     }
